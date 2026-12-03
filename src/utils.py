@@ -1,3 +1,6 @@
+import matplotlib
+
+matplotlib.use("Agg")  # save plots without needing a display
 import matplotlib.pyplot as plt
 import pandas as pd
 
@@ -13,4 +16,4 @@ def plot_rewards(rewards, window=20, save_path=None):
     plt.grid(True)
     if save_path:
         plt.savefig(save_path)
-    plt.show()
+    plt.close()
